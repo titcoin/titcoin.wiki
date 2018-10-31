@@ -10,7 +10,7 @@ rpcallowip=127.0.0.1
 server=1
 ```
 
-4. Start the Titcoin wallet and leave it open while you mine. Create a new payment request called "mining" or something similar. You will use this address to receive block rewards.
+4. Start the Titcoin wallet and leave it open while you mine. Create a new payment request called "mined" or something similar. You will use this address to receive block rewards.
 
 5. Execute the following in a command prompt (For running Windows exe files in a command prompt, see:
 https://www.howtogeek.com/209694/running-an-.exe-file-via-command-prompt/):

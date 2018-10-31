@@ -21,7 +21,7 @@ bfgminer.exe -o http://localhost:8697 -u someusername -p somepassword
 	--stratum-port=3333
 (OR)    --http-port=3333
 ```
-
+* You need to write everything on one line. 8697 is the Titcoin RPC port.
 
 6. Then connect your miner to:
 ```

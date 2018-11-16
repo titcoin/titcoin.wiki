@@ -9,3 +9,5 @@ You can not "acquire" a cryptocurrency. A cryptocurrency is a distributed consen
 ## Where do I start?
 
 Our website is still in the making. You can start by joining us on Discord (https://discord.gg/PADaP7s) and reading the Bitcointalk announcement (https://bitcointalk.org/index.php?topic=5018869.0) which explains more about the project.
+
+You can download the wallet here: https://github.com/titcoin/titcoin/releases/tag/v0.16.3-titcoin

@@ -26,6 +26,9 @@ For clients / subs:
 
 ## Online shops
 
+* Partnering with Titcoin can improve your visibility. We will keep a list of shops that accept Titcoin!
+* Payments can not be blocked/censored by payment processors.
+
 ## Bitcoin users
 
 * Much faster transactions

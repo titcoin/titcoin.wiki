@@ -15,3 +15,5 @@ See [[Benefits|Benefits]].
 Our website is still in the making. You can start by joining us on Discord (https://discord.gg/PADaP7s) and reading the Bitcointalk announcement (https://bitcointalk.org/index.php?topic=5018869.0) which explains more about the project.
 
 You can download the wallet here: https://github.com/titcoin/titcoin/releases/tag/v0.16.3-titcoin
+
+You can currently buy and sell Titcoins on Yobit: https://yobit.net/en/trade/TIT/BTC Before buying coins, please go to https://yobit.net/en/wallets/ and verify that withdrawals for TIT work (i.e. the wallet status displays "online" when clicking on either the "+" or the "-").

@@ -4,6 +4,7 @@ There are different benefits of using Titcoin in different use cases. Below are 
 
 * If you are using Instagram, Reddit, Twitter, Facebook or any other social media site, you can receive tips with Titcoin even though your site does not support tipping.
 * You can also receive tips by other users for videos uploaded to porn sites like Pornhub.
+* You can offer sending some Titcoins to other users if you think they are sexy. ;)
 
 ## Cam girls
 

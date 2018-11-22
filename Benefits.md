@@ -8,10 +8,17 @@ There are different benefits of using Titcoin in different use cases. Below are 
 
 ## Cam girls
 
+For cam girls:
+
 * Every single cent of the tipped money belongs to you. You don't have to share your income with the cam site. (Note that this _might_ be against the terms of use of your site, so be careful!)
 * Even users who are not registered at the site can send you money.
 * No need to withdraw or cash out, your money is safe after receiving it to your wallet.
 * Payments are usually processed within 1 minute.
+
+For viewers:
+
+* Send tips (and possibly participate in the session that way) without having to register at the site
+* Titcoin can be used for many purposes, not just for tipping at the cam site. So your money is not lost if you change your mind, you can possibly save a lot of money.
 
 ## Femdom / Findom
 

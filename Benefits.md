@@ -6,7 +6,7 @@ There are different benefits of using Titcoin in different use cases. Below are 
 * You can also receive tips by other users for videos uploaded to porn sites like Pornhub.
 * You can offer sending some Titcoins to other users if you think they are sexy. ;) Titcoin can kind of be seen as a "currency of appreciation", in order to motivate the person to keep doing what they are doing.
 
-## Cam girls
+## Webcam / Livecam sites
 
 For cam girls:
 

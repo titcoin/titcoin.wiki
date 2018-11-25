@@ -1,4 +1,4 @@
-Overview of hardcoded peer nodes:
+Overview of hardcoded seed nodes:
 
 | IP | Description |
 | --- | ----------- |

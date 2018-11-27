@@ -19,6 +19,12 @@ For viewers:
 * Send tips (and possibly participate in the session that way) without having to register at the site
 * Titcoin can be used for many purposes, not just for tipping at the cam site. So your money is not lost if you change your mind, you can possibly save a lot of money.
 
+
+## Online shops
+
+* Partnering with Titcoin can improve your visibility. We will keep a list of shops that accept Titcoin!
+* Payments can not be blocked/censored by payment processors.
+
 ## Femdom / Findom
 
 For dommes:
@@ -31,10 +37,6 @@ For clients / subs:
 * Store the address of your domme in your address book
 * Payments do not appear on your credit card statement.
 
-## Online shops
-
-* Partnering with Titcoin can improve your visibility. We will keep a list of shops that accept Titcoin!
-* Payments can not be blocked/censored by payment processors.
 
 ## Bitcoin users
 

@@ -25,7 +25,7 @@ We are selecting posts as the winner of the giveaway according to the following 
 3. Let the wallet sync with the network. (This can take multiple hours but only has to be done once.)
 4. After synchronization has finished, go to the Receive tab and click on "Request payment". (You can add some description in the above fields but you don't have to. For example you can label the payment as "Giveaway" and set '1000' as the amount)
 5. In the new window, click on "Copy address" to copy the shown address to memory. The address is just a long string of random characters.
-6. You can paste the address in a comment in order to claim your price.
+6. Paste the address in a comment by replying to the giveaway winner announcement.
 
 You will usually receive the giveaway to your wallet within one day.
 

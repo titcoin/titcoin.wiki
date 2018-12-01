@@ -27,7 +27,7 @@ We are selecting posts as the winner of the giveaway according to the following 
 5. In the new window, click on "Copy address" to copy the shown address to memory. The address is just a long string of random characters.
 6. You can paste the address in a comment in order to claim your price.
 
-You will usually receive your giveaway price to your wallet within one day.
+You will usually receive the giveaway to your wallet within one day.
 
 ## What can I do with it?
 

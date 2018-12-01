@@ -26,3 +26,13 @@ We are selecting posts as the winner of the giveaway according to the following 
 4. After synchronization has finished, go to the Receive tab and click on "Request payment". (You can add some description in the above fields but you don't have to. For example you can label the payment as "Giveaway" and set '1000' as the amount)
 5. In the new window, click on "Copy address" to copy the shown address to memory. The address is just a long random string of characters.
 6. You can paste the address in a comment in order to claim your price.
+
+You will usually receive your giveaway price to your wallet within one day.
+
+## What can I do with it?
+
+Titcoin is a cryptocurrency, it is similar to real money. As more people learn about Titcoin, there will also be more places where you can use it for payments. Currently you can only exchange your Titcoin with other people, but if you just keep them for yourself there are good chances that they will gain real monetary value in the future.
+
+So feel free to send around Titcoins with other people for fun or to pay them for something, or just forget about it until 1 Titcoin will be worth $1 so you will have $1000 on your computer. ;)
+
+In the mean time you can join our Discord (https://discord.gg/PADaP7s) if you want to get involved in our project.

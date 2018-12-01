@@ -1,0 +1,28 @@
+## What is Titcoin?
+
+Titcoin is a cryptocurrency for tipping (or payments in general) for adult related stuff. For more info, see https://titcoin.website
+
+## Giveaway rules
+
+* Every day, we are giving away **1000 Titcoin for free** to one girl on social media who posts a **picture of her tits**!
+* We will be notifying the winner of each day by commenting under their post.
+* The giveaway can be claimed by replying with your Titcoin address **within 1 week**.
+* Only women can participate (men boobs are not allowed :P).
+
+## Selection criteria
+
+We are selecting posts as the winner of the giveaway according to the following criteria:
+
+* Popular posts (with many upvotes) have better chances of being selected.
+* Posts that contain a vulva or penis will NOT be selected.
+* Posts of verified accounts have better chances of being selected.
+* Posts that contain the word "Titcoin" have better chances of being selected.
+
+## How do I claim my giveaway?
+
+1. Go to our homepage (https://titcoin.website) and download the wallet. There are download options for Windows and Mac OS, Linux users please compile the wallet on their own PC.
+2. Install the wallet and start it.
+3. Let the wallet sync with the network. (This can take multiple hours but only has to be done once.)
+4. After synchronization has finished, go to the Receive tab and click on "Request payment". (You can add some description in the above fields but you don't have to. For example you can label the payment as "Giveaway" and set '1000' as the amount)
+5. In the new window, click on "Copy address" to copy the shown address to memory.
+6. You can paste the address in a comment in order to claim your price.

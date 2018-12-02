@@ -9,6 +9,17 @@ One of the main use cases of Titcoin is tipping, i.e. sending small payments to 
 * It is possible to send **any amount**, even tiny fractions of a dollar.
 * Titcoin is **international**, it works across all countries.
 
+## Selling stuff
+
+If you are selling products or services and accept Titcoin as a payment method, you are making the Titcoin community and ecosystem grow. If the community grows, the price of 1 TIT (Titcoin) will rise due to increased demand. If you are holding some Titcoins, this means that the value of your funds will grow as well. So accepting Titcoin as a payment method can be seen as a **kind of investment**, while you are already **creating demand** by offering your products/services for Titcoin.
+
+## Buying stuff
+
+Paying for products or services has advantages for you as a buyer as well:
+
+* You are creating **sales volume** which makes the Titcoin community thrive and grow. In turn the value of your remaining coins will rise, so the total value of your funds will probably be higher than if you would just keep everything for yourself.
+* While Titcoin is not completely untraceable, Titcoin payments will not show up on your credit card or Paypal account, which makes it ideally suited for payments that not everybody should know about. ;)
+
 ## Webcam / Livecam sites
 
 For cam girls:

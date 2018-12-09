@@ -1,6 +1,6 @@
 ## What is Titcoin?
 
-Titcoin is a cryptocurrency for tipping (or payments in general) for adult related stuff. For more info, see https://titcoin.website
+Titcoin is a cryptocurrency for tipping (or payments in general) for adult related stuff. We are giving away some Titcoins for free in order to spread the word and grow our community! :) For more info, see https://titcoin.website
 
 ## Giveaway rules
 

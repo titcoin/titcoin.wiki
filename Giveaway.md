@@ -8,6 +8,7 @@ Titcoin is a cryptocurrency for tipping (or payments in general) for adult relat
 * We will be notifying the winner of each day by commenting under their post.
 * The giveaway can be claimed by replying with your Titcoin address **within 1 week**.
 * Only women can participate (men boobs are not allowed :P).
+* The winner of each day will be announced on Gab: https://gab.com/titcoin
 
 ## Selection criteria
 
@@ -17,6 +18,7 @@ We are selecting posts as the winner of the giveaway according to the following 
 * Posts that contain a vulva or penis will NOT be selected.
 * Posts of verified accounts have better chances of being selected.
 * Posts that contain the word "Titcoin" have better chances of being selected.
+* NEW: Posts that include your face have better chances of being selected. (Titcoin is about real people, not about body parts!)
 
 ## How do I claim my giveaway?
 

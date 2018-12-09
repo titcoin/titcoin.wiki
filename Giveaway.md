@@ -37,4 +37,4 @@ Titcoin is a cryptocurrency, it is similar to real money. As more people learn a
 
 So feel free to send around Titcoins with other people for fun or to pay them for something, or just forget about it until 1 Titcoin will be worth $1 so you will have $1000 on your computer. ;)
 
-In the mean time you can join our Discord (https://discord.gg/PADaP7s) if you want to get involved in our project.
+In the mean time you can visit our Discord (https://discord.gg/PADaP7s) if you are interested in joining our community. :)

@@ -17,7 +17,7 @@ We are selecting posts as the winner of the giveaway according to the following 
 * Popular posts (with many upvotes) have better chances of being selected.
 * Posts that contain a vulva or penis will NOT be selected.
 * Posts of verified accounts have better chances of being selected.
-* Posts that contain the word "Titcoin" have better chances of being selected.
+* Posts that contain the word "tits" or "Titcoin" have better chances of being selected.
 * NEW: Posts that include your face have better chances of being selected. (Titcoin is about real people, not about body parts!)
 
 ## How do I claim my giveaway?

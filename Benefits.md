@@ -1,5 +1,7 @@
 There are different benefits of using Titcoin in different use cases. Below are some example use cases and what advantages using Titcoin has for you in that case.
 
+See our homepage for more info: https://titcoin.website/
+
 ## Tipping
 
 One of the main use cases of Titcoin is tipping, i.e. sending small payments to other people to support them. Compared to other tipping methods, Titcoin has the following advantages:
